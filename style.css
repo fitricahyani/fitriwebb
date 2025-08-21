@@ -1,0 +1,25 @@
+.banner {
+     background: url("image/poyto.jpg") no-repeat center center;
+      background-size: cover;
+      padding-top: 20%;
+      padding-bottom: 20%;
+      color: #1d1b1a;
+}
+
+.lingkaran {
+     display: inline-block;
+     border-radius: 50%;
+     width: 150px;
+     margin: auto;
+     height: 150px;;
+     color: rgb(0, 0, 0);
+     background-color: rgb(252, 196, 122);
+} 
+
+.lingkaran i{
+    position: relative;
+    top: 30px;
+}
+.crop-img {
+    object-fit: cover
+}
